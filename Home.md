@@ -11,4 +11,4 @@ the next pi is my docker host. i testing docker on this pi.
 
 the next pi is my home entertainment with pictures, videos and much more on a lan based storage.
 
-on the another pi's i test much more ansible, docker, nodejs, python and other stuff.
+on the other pi's i test much more ansible, docker, nodejs, python and other stuff.
